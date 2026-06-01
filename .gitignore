@@ -1,0 +1,36 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Build/output folders
+dist/
+build/
+out/
+data/raw/
+data/clusters/
+data/processed/
+
+
+# Python
+__pycache__/
+*.pyc
+
+# Java
+*.class
+
+# Temporary files
+*.tmp
+*.temp
